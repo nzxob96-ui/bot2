@@ -1,0 +1,13 @@
+# Example Spotify Cookie File (Netscape Format)
+# Replace YOUR_COOKIE_VALUE with your actual sp_dc cookie value
+# 
+# How to get your cookie:
+# 1. Go to https://open.spotify.com
+# 2. Login to your account
+# 3. Press F12 (Developer Tools)
+# 4. Go to Application/Storage → Cookies
+# 5. Find 'sp_dc' cookie and copy its value
+# 6. Replace the value below
+
+.spotify.com	TRUE	/	FALSE	1234567890	sp_dc	YOUR_COOKIE_VALUE_HERE
+

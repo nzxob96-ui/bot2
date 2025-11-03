@@ -1,0 +1,14 @@
+[
+  {
+    "domain": ".spotify.com",
+    "flag": "TRUE",
+    "path": "/",
+    "secure": false,
+    "expirationDate": 1234567890,
+    "name": "sp_dc",
+    "value": "YOUR_COOKIE_VALUE_HERE",
+    "httpOnly": true,
+    "hostOnly": false
+  }
+]
+

@@ -1,0 +1,20 @@
+{
+  "bot_settings": {
+    "prefix": "!",
+    "status": "!help | Spotify Cookie Checker",
+    "timeout": 15,
+    "max_threads": 10
+  },
+  "checker_settings": {
+    "use_proxy": false,
+    "proxy_list": [],
+    "retry_attempts": 3,
+    "delay_between_checks": 0.5
+  },
+  "output_settings": {
+    "save_results": true,
+    "results_folder": "results",
+    "timestamp_format": "%Y%m%d_%H%M%S"
+  }
+}
+
